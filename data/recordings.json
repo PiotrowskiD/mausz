@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Wielki Królik",
+    "reader": "Kasia",
+    "file": "media/kasia-krolik.mp4"
+  },
+  {
+    "title": "Nocna Przygoda",
+    "reader": "Tomek",
+    "file": "media/tomek-przygoda.mp4"
+  },
+  {
+    "title": "Kołysanka",
+    "reader": "Maja",
+    "file": "media/maja-piosenka.mp3",
+    "photo": "photos/maja.jpg"
+  },
+  {
+    "title": "Wierszyk na dobranoc",
+    "reader": "Janek",
+    "file": "media/janek-wierszyk.mp3"
+  }
+]
